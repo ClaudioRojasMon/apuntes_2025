@@ -7,6 +7,8 @@ parts:
       - file: Inteligencia Artificial I
       - file: Inteligencia Artificial II
       - file: Inteligencia Artificial III
+        sections:
+          - file: Agentes_de_IA
       - file: Mitos y Realidades
       - file: Mitos y Realidades II
       - file: Sesgos
@@ -38,4 +40,5 @@ parts:
   - caption: Referencias
     numbered: false
     chapters:
+      - file: Glosario
       - file: BibliografiaVF

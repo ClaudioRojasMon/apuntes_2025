@@ -63,7 +63,7 @@ Exploraremos qué es la IA, cómo funciona, y cómo usarla de manera ética y ef
 
 | Capítulo | Tema |
 |----------|------|
-| 1-3 | Fundamentos: Qué es la IA, su historia y la IA Generativa |
+| 1-3 | Fundamentos: Qué es la IA, su historia, la IA Generativa y los agentes de IA |
 | 4-5 | Mitos, realidades y aplicaciones en investigación histórica |
 | 6-8 | Ética: Sesgos algorítmicos, deepfakes y privacidad de datos |
 | 9-10 | Uso responsable: Cómo usar IA en tus tareas y herramientas disponibles |
@@ -92,6 +92,10 @@ Programación aplicada al análisis histórico, desde lo básico hasta proyectos
 | 22-23 | Pandas: análisis y manipulación de datos tabulares |
 | 24 | Tokenización y análisis de texto: procesando discursos |
 | 25 | Análisis de documentos PDF: extrayendo historia de archivos |
+
+---
+
+Al final encontrarás un **{doc}`Glosario`** con los conceptos del libro.
 
 ---
 

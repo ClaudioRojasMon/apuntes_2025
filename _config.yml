@@ -1,7 +1,7 @@
 # Book settings
 title: Programando la Historia
 author: Claudio Rojas Monsalves
-logo: Original.png
+logo: bitacoralab.png
 execute:
   execute_notebooks: 'off'
 latex:
