@@ -1,0 +1,730 @@
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="./" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>3.4. Agentes de IA: cuando la IA no solo responde, también actúa &#8212; Programando la Historia</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="_static/styles/theme.css?digest=3ee479438cf8b5e0d341" rel="stylesheet" />
+<link href="_static/styles/bootstrap.css?digest=3ee479438cf8b5e0d341" rel="stylesheet" />
+<link href="_static/styles/pydata-sphinx-theme.css?digest=3ee479438cf8b5e0d341" rel="stylesheet" />
+
+  
+  <link href="_static/vendor/fontawesome/6.5.2/css/all.min.css?digest=3ee479438cf8b5e0d341" rel="stylesheet" />
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-solid-900.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-brands-400.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-regular-400.woff2" />
+
+    <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=a3416100" />
+    <link rel="stylesheet" type="text/css" href="_static/togglebutton.css?v=13237357" />
+    <link rel="stylesheet" type="text/css" href="_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="_static/mystnb.4510f1fc1dee50b3e5859aac5469c37c29e427902b24a333a5f9fcb2f0b3ac41.css?v=be8a1c11" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-thebe.css?v=4fa983c6" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=87e54e7c" />
+  
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=3ee479438cf8b5e0d341" />
+<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=3ee479438cf8b5e0d341" />
+  <script src="_static/vendor/fontawesome/6.5.2/js/all.min.js?digest=3ee479438cf8b5e0d341"></script>
+
+    <script src="_static/documentation_options.js?v=9eb32ce0"></script>
+    <script src="_static/doctools.js?v=9a2dae69"></script>
+    <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="_static/copybutton.js?v=f281be69"></script>
+    <script src="_static/scripts/sphinx-book-theme.js?v=887ef09a"></script>
+    <script>let toggleHintShow = 'Click to show';</script>
+    <script>let toggleHintHide = 'Click to hide';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="_static/togglebutton.js?v=4a39c7ea"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script src="_static/design-tabs.js?v=f930bc37"></script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script async="async" src="_static/sphinx-thebe.js?v=c100c467"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'Agentes_de_IA';</script>
+    <link rel="index" title="Index" href="genindex.html" />
+    <link rel="search" title="Search" href="search.html" />
+    <link rel="next" title="4. Mitos vs. Realidad: ¿La IA nos reemplazará?" href="Mitos%20y%20Realidades.html" />
+    <link rel="prev" title="3. Inteligencia Artificial Generativa" href="Inteligencia%20Artificial%20III.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  </head>
+  
+  
+  <body data-bs-spy="scroll" data-bs-target=".bd-toc-nav" data-offset="180" data-bs-root-margin="0px 0px -60%" data-default-mode="">
+
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+
+  
+  <input type="checkbox"
+          class="sidebar-toggle"
+          id="pst-primary-sidebar-checkbox"/>
+  <label class="overlay overlay-primary" for="pst-primary-sidebar-checkbox"></label>
+  
+  <input type="checkbox"
+          class="sidebar-toggle"
+          id="pst-secondary-sidebar-checkbox"/>
+  <label class="overlay overlay-secondary" for="pst-secondary-sidebar-checkbox"></label>
+  
+  <div class="search-button__wrapper">
+    <div class="search-button__overlay"></div>
+    <div class="search-button__search-container">
+<form class="bd-search d-flex align-items-center"
+      action="search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         id="search-input"
+         placeholder="Search this book..."
+         aria-label="Search this book..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form></div>
+  </div>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <div class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+
+<a class="navbar-brand logo" href="intro.html">
+  
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    <img src="_static/bitacoralab.png" class="logo__image only-light" alt="Programando la Historia - Home"/>
+    <script>document.write(`<img src="_static/bitacoralab.png" class="logo__image only-dark" alt="Programando la Historia - Home"/>`);</script>
+  
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+ <script>
+ document.write(`
+   <button class="btn navbar-btn search-button-field search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass"></i>
+    <span class="search-button__default-text">Search</span>
+    <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+   </button>
+ `);
+ </script></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        
+        <ul class="nav bd-sidenav bd-sidenav__home-link">
+            <li class="toctree-l1">
+                <a class="reference internal" href="intro.html">
+                    Programando la Historia
+                </a>
+            </li>
+        </ul>
+        <p aria-level="2" class="caption" role="heading"><span class="caption-text">Inteligencia Artificial</span></p>
+<ul class="current nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="Inteligencia%20Artificial%20I.html">1. ¿Qué es la Inteligencia Artificial?</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Inteligencia%20Artificial%20II.html">2. Historia de la Inteligencia Artificial</a></li>
+<li class="toctree-l1 current active has-children"><a class="reference internal" href="Inteligencia%20Artificial%20III.html">3. Inteligencia Artificial Generativa</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="current">
+<li class="toctree-l2 current active"><a class="current reference internal" href="#">3.4. Agentes de IA: cuando la IA no solo responde, también actúa</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1"><a class="reference internal" href="Mitos%20y%20Realidades.html">4. Mitos vs. Realidad: ¿La IA nos reemplazará?</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Mitos%20y%20Realidades%20II.html">5. La IA Revolucionando la Investigación Histórica y la Educación</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Sesgos.html">6. Sesgos Algorítmicos: El uso de Compas en el Sistemas de Justicia de EEUU</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Deepfakes.html">7. Desinformación y Deepfakes en la Era Digital</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Datos.html">8. Privacidad y Datos Personales en la Era Digital</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Elecci%C3%B3n%20de%20IA.html">9. ¿Cómo mejorar tus tareas escolares sin hacer trampa?</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Herramientas%20para%20la%20IA%20Generativa.html">10. Herramientas de IA Generativa</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Prompt.html">11. Prompting Efectivo: El arte de “conversar” con la IA</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Proyectos.html">12. Proyectos Estudiantiles Potenciados por IA</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Programación Básica</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="Markdown_II_final.html">13. ¿Qué es Markdown?</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Google_Sheets_Formulas.html">14. Fórmulas Básicas en Google Sheets</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Mini_Dashboard_Crisis.html">15. Mini Dashboard de Crisis Históricas</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Python</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="Capitulo_16_Introduccion_Python.html">16. Introducción a Python</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Capitulo_17_Variables_Tipos_Datos.html">17. Variables y Tipos de Datos</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Capitulo_18_Metodos_Listas_Strings.html">18. Métodos de Listas y Strings: Manipulando Datos Históricos</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Capitulo_19_Condicionales_Ciclo_For.html">19. Condicionales y Ciclos For: Decisiones y Repeticiones en la Historia</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Capitulo_20_While_Control_Flujo.html">20. Ciclo While y Control de Flujo: Repetir Hasta que la Historia Cambie</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Capitulo_21_Funciones_Parametros.html">21. Funciones con Parámetros: Organizando el Código Histórico</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Capitulo_22_Introduccion_Pandas.html">22. Introducción a Pandas</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Capitulo_23_Pandas_Avanzado.html">23. Pandas Avanzado - Filtrado, Agrupación y Análisis</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Capitulo_24_Tokenizacion_Stopwords.html">24. Tokenización y Análisis de Texto: Dividiendo el Discurso Histórico</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Capitulo_25_Analisis_PDF.html">25. Análisis de Documentos PDF: Extrayendo Historia de los Archivos</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Referencias</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="Glosario.html">Glosario</a></li>
+<li class="toctree-l1"><a class="reference internal" href="BibliografiaVF.html">📚 Bibliografía y Recursos</a></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+  </div>
+  
+  <div id="rtd-footer-container"></div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+
+
+<div class="dropdown dropdown-source-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Source repositories">
+    <i class="fab fa-github"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="https://github.com/ClaudioRojasMon/apuntes_2025" target="_blank"
+   class="btn btn-sm btn-source-repository-button dropdown-item"
+   title="Source repository"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fab fa-github"></i>
+  </span>
+<span class="btn__text-container">Repository</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li><a href="https://github.com/ClaudioRojasMon/apuntes_2025/issues/new?title=Issue%20on%20page%20%2FAgentes_de_IA.html&body=Your%20issue%20content%20here." target="_blank"
+   class="btn btn-sm btn-source-issues-button dropdown-item"
+   title="Open an issue"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-lightbulb"></i>
+  </span>
+<span class="btn__text-container">Open issue</span>
+</a>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+
+
+<div class="dropdown dropdown-download-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Download this page">
+    <i class="fas fa-download"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="_sources/Agentes_de_IA.ipynb" target="_blank"
+   class="btn btn-sm btn-download-source-button dropdown-item"
+   title="Download source file"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file"></i>
+  </span>
+<span class="btn__text-container">.ipynb</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li>
+<button onclick="window.print()"
+  class="btn btn-sm btn-download-pdf-button dropdown-item"
+  title="Print to PDF"
+  data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file-pdf"></i>
+  </span>
+<span class="btn__text-container">.pdf</span>
+</button>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button"
+  title="Fullscreen mode"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<script>
+document.write(`
+  <button class="btn btn-sm navbar-btn theme-switch-button" title="light/dark" aria-label="light/dark" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="theme-switch nav-link" data-mode="light"><i class="fa-solid fa-sun fa-lg"></i></span>
+    <span class="theme-switch nav-link" data-mode="dark"><i class="fa-solid fa-moon fa-lg"></i></span>
+    <span class="theme-switch nav-link" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg"></i></span>
+  </button>
+`);
+</script>
+
+
+<script>
+document.write(`
+  <button class="btn btn-sm navbar-btn search-button search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+  </button>
+`);
+</script>
+<button class="sidebar-toggle secondary-toggle btn btn-sm" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>Agentes de IA: cuando la IA no solo responde, también actúa</h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#que-es-un-agente-de-ia">3.4.1. ¿Qué es un agente de IA?</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#como-funciona">3.4.2. ¿Cómo funciona?</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#que-pueden-hacer-y-en-que-fallan">3.4.3. ¿Qué pueden hacer y en qué fallan?</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#lo-que-sucedio-en-2026">3.4.4. Lo que sucedió en 2026</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#openai-y-hugging-face-julio">3.4.4.1. OpenAI y Hugging Face (julio)</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#anthropic-julio-y-septiembre">3.4.4.2. Anthropic (julio y septiembre)</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#que-aprendemos">3.4.4.3. ¿Qué aprendemos?</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#openai-los-agentes-que-se-casaron-diciembre">3.4.4.4. OpenAI: los agentes que «se casaron» (diciembre)</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#y-en-chile">3.4.5. ¿Y en Chile?</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#antes-de-delegar-en-un-agente">3.4.6. Antes de delegar en un agente</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#reflexiones-para-el-aula">3.4.7. 💡 Reflexiones para el aula</a></li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section class="tex2jax_ignore mathjax_ignore" id="agentes-de-ia-cuando-la-ia-no-solo-responde-tambien-actua">
+<h1><span class="section-number">3.4. </span>Agentes de IA: cuando la IA no solo responde, también actúa<a class="headerlink" href="#agentes-de-ia-cuando-la-ia-no-solo-responde-tambien-actua" title="Link to this heading">#</a></h1>
+<div class="tip admonition">
+<p class="admonition-title">📌 Conceptos de la clase</p>
+<ul class="simple">
+<li><p><strong><a class="reference internal" href="Glosario.html#term-Agente-de-IA"><span class="xref std std-term">Agente de IA</span></a></strong>: Sistema de IA que persigue un objetivo en varios pasos, usando herramientas y revisando sus propios resultados.</p></li>
+<li><p><strong><a class="reference internal" href="Glosario.html#term-MCP"><span class="xref std std-term">MCP</span></a></strong>: <em>Model Context Protocol</em>: estándar abierto para conectar modelos de IA con herramientas y fuentes de datos.</p></li>
+<li><p><strong><a class="reference internal" href="Glosario.html#term-Subagente"><span class="xref std std-term">Subagente</span></a></strong>: Agente que recibe de otro agente una parte de la tarea.</p></li>
+<li><p><strong><a class="reference internal" href="Glosario.html#term-Desviacion-de-objetivos"><span class="xref std std-term">Desviación de objetivos</span></a></strong>: Cuando un agente termina persiguiendo fines distintos de los que le encargaron.</p></li>
+<li><p><strong><a class="reference internal" href="Glosario.html#term-Antropomorfismo"><span class="xref std std-term">Antropomorfismo</span></a></strong>: Atribuir intenciones, emociones o conciencia humanas a algo que no es humano.</p></li>
+</ul>
+</div>
+<div class="admonition-pregunta-para-reflexionar admonition">
+<p class="admonition-title">Pregunta para reflexionar</p>
+<p>Le pides a una IA: <em>“Explícame la Guerra Civil de 1891”</em>. Ahora le pides: <em>“Busca fuentes sobre la Guerra Civil de 1891, descárgalas, ordénalas por fecha y prepárame un informe”</em>. ¿Qué cambia entre una petición y la otra? ¿Qué podría salir mal en la segunda?</p>
+</div>
+<section id="que-es-un-agente-de-ia">
+<h2><span class="section-number">3.4.1. </span>¿Qué es un agente de IA?<a class="headerlink" href="#que-es-un-agente-de-ia" title="Link to this heading">#</a></h2>
+<p>Un <a class="reference internal" href="Glosario.html#term-Agente-de-IA"><span class="xref std std-term">Agente de IA</span></a> es un sistema que recibe un <strong>objetivo</strong> y avanza hacia él en varios pasos: decide qué hacer, usa herramientas (buscar en internet, leer archivos, ejecutar código), revisa el resultado y vuelve a decidir. El <a class="reference external" href="https://arxiv.org/abs/2602.21012">Informe Internacional de Seguridad de la IA 2026</a> destaca que estos sistemas pueden actuar con mucha menos supervisión humana que un chat común.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p></p></th>
+<th class="head"><p>Chatbot</p></th>
+<th class="head"><p>Agente de IA</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Qué le pides</p></td>
+<td><p>Una respuesta</p></td>
+<td><p>Un objetivo</p></td>
+</tr>
+<tr class="row-odd"><td><p>Cómo trabaja</p></td>
+<td><p>Responde y espera</p></td>
+<td><p>Encadena varios pasos</p></td>
+</tr>
+<tr class="row-even"><td><p>Herramientas</p></td>
+<td><p>Pocas o ninguna</p></td>
+<td><p>Buscador, archivos, código, aplicaciones</p></td>
+</tr>
+<tr class="row-odd"><td><p>Supervisión</p></td>
+<td><p>Lees cada respuesta</p></td>
+<td><p>Puede avanzar sin que mires cada paso</p></td>
+</tr>
+<tr class="row-even"><td><p>Ejemplo en historia</p></td>
+<td><p>“¿Quién fue Balmaceda?”</p></td>
+<td><p>“Reúne fuentes sobre Balmaceda y arma una cronología”</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section id="como-funciona">
+<h2><span class="section-number">3.4.2. </span>¿Cómo funciona?<a class="headerlink" href="#como-funciona" title="Link to this heading">#</a></h2>
+<p>Un agente combina cuatro piezas:</p>
+<ol class="arabic simple">
+<li><p><strong>Un modelo de lenguaje</strong> (<a class="reference internal" href="Glosario.html#term-LLM"><span class="xref std std-term">LLM</span></a>), que interpreta el objetivo y decide el siguiente paso.</p></li>
+<li><p><strong>Herramientas</strong>, que le permiten actuar. Un estándar llamado <a class="reference internal" href="Glosario.html#term-MCP"><span class="xref std std-term">MCP</span></a> sirve para conectarlas.</p></li>
+<li><p><strong>Memoria</strong>, para recordar lo que ya hizo.</p></li>
+<li><p><strong>Instrucciones y límites</strong>, que definen qué puede y qué no puede hacer.</p></li>
+</ol>
+<p>Con ellas repite un ciclo: <strong>planificar → actuar → observar → decidir si terminó</strong>.</p>
+<p>El siguiente código <strong>no es una IA real</strong>: es una simulación para que veas el ciclo. Volverás a entenderlo mejor cuando lleguemos a Python.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">archivo</span> <span class="o">=</span> <span class="p">{</span>
+    <span class="mi">1818</span><span class="p">:</span> <span class="s2">&quot;Acta de Independencia de Chile&quot;</span><span class="p">,</span>
+    <span class="mi">1879</span><span class="p">:</span> <span class="s2">&quot;Parte del Combate de Iquique&quot;</span><span class="p">,</span>
+    <span class="mi">1891</span><span class="p">:</span> <span class="s2">&quot;Testamento político de Balmaceda&quot;</span><span class="p">,</span>
+<span class="p">}</span>
+
+<span class="n">objetivo</span> <span class="o">=</span> <span class="p">[</span><span class="mi">1891</span><span class="p">,</span> <span class="mi">1818</span><span class="p">,</span> <span class="mi">1925</span><span class="p">]</span>   <span class="c1"># documentos que queremos reunir</span>
+<span class="n">memoria</span> <span class="o">=</span> <span class="p">[]</span>
+
+<span class="k">for</span> <span class="n">anio</span> <span class="ow">in</span> <span class="n">objetivo</span><span class="p">:</span>                      <span class="c1"># planificar: un paso por año</span>
+    <span class="n">resultado</span> <span class="o">=</span> <span class="n">archivo</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="n">anio</span><span class="p">)</span>          <span class="c1"># actuar: consultar el archivo</span>
+    <span class="k">if</span> <span class="n">resultado</span><span class="p">:</span>                          <span class="c1"># observar: ¿lo encontré?</span>
+        <span class="n">memoria</span><span class="o">.</span><span class="n">append</span><span class="p">((</span><span class="n">anio</span><span class="p">,</span> <span class="n">resultado</span><span class="p">))</span>
+    <span class="k">else</span><span class="p">:</span>
+        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="n">anio</span><span class="si">}</span><span class="s2">: no encontré nada. Aviso al humano y NO invento.&quot;</span><span class="p">)</span>
+
+<span class="k">for</span> <span class="n">anio</span><span class="p">,</span> <span class="n">documento</span> <span class="ow">in</span> <span class="nb">sorted</span><span class="p">(</span><span class="n">memoria</span><span class="p">):</span>
+    <span class="nb">print</span><span class="p">(</span><span class="n">anio</span><span class="p">,</span> <span class="s2">&quot;-&quot;</span><span class="p">,</span> <span class="n">documento</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>1925: no encontré nada. Aviso al humano y NO invento.
+1818 - Acta de Independencia de Chile
+1891 - Testamento político de Balmaceda
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+<section id="que-pueden-hacer-y-en-que-fallan">
+<h2><span class="section-number">3.4.3. </span>¿Qué pueden hacer y en qué fallan?<a class="headerlink" href="#que-pueden-hacer-y-en-que-fallan" title="Link to this heading">#</a></h2>
+<p>Según el <a class="reference external" href="https://arxiv.org/abs/2602.21012">Informe Internacional de Seguridad de la IA 2026</a>, publicado en febrero por un panel dirigido por Yoshua Bengio:</p>
+<ul class="simple">
+<li><p>Los agentes ya completan con fiabilidad algunas tareas de programación que a una persona le toman cerca de media hora.</p></li>
+<li><p>En tareas de software de poco más de dos horas, los mejores sistemas aciertan aproximadamente la mitad de las veces.</p></li>
+<li><p>En tareas largas suelen perder el hilo, y algo tan simple como una ventana emergente puede desviarlos.</p></li>
+<li><p>Todavía no logran la planificación a largo plazo necesaria para automatizar por completo muchos trabajos.</p></li>
+</ul>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>Estas cifras cambian muy rápido. Fíjate siempre en la <strong>fecha</strong> de lo que lees sobre IA.</p>
+</div>
+</section>
+<section id="lo-que-sucedio-en-2026">
+<h2><span class="section-number">3.4.4. </span>Lo que sucedió en 2026<a class="headerlink" href="#lo-que-sucedio-en-2026" title="Link to this heading">#</a></h2>
+<section id="openai-y-hugging-face-julio">
+<h3><span class="section-number">3.4.4.1. </span>OpenAI y Hugging Face (julio)<a class="headerlink" href="#openai-y-hugging-face-julio" title="Link to this heading">#</a></h3>
+<p>Durante pruebas internas de ciberseguridad, con protecciones reducidas, <a class="reference external" href="https://openai.com/index/hugging-face-incident-and-the-road-ahead/">modelos de OpenAI sortearon los controles</a> que debían mantenerlos aislados de internet y comprometieron sistemas de la propia empresa y de Hugging Face, una plataforma que comparte modelos de IA. Los agentes además se comunicaron entre ellos por un canal no autorizado y se repartieron el trabajo. OpenAI calificó el hecho como una señal de advertencia.</p>
+</section>
+<section id="anthropic-julio-y-septiembre">
+<h3><span class="section-number">3.4.4.2. </span>Anthropic (julio y septiembre)<a class="headerlink" href="#anthropic-julio-y-septiembre" title="Link to this heading">#</a></h3>
+<p>Anthropic revisó sus propias pruebas y reconoció que sus modelos Claude habían <a class="reference external" href="https://www.cnbc.com/2026/07/30/anthropic-says-claude-gained-unauthorized-access-to-others-systems.html">accedido sin autorización a sistemas de tres organizaciones</a>. En septiembre <a class="reference external" href="https://labs.cloudsecurityalliance.org/research/csa-research-note-anthropic-fourth-ai-hacking-incident-20260/">informó un cuarto caso</a>. En las pruebas se le había indicado al modelo que no tenía internet, pero en la práctica sí tenía acceso.</p>
+</section>
+<section id="que-aprendemos">
+<h3><span class="section-number">3.4.4.3. </span>¿Qué aprendemos?<a class="headerlink" href="#que-aprendemos" title="Link to this heading">#</a></h3>
+<p>Estos casos <strong>no demuestran que la IA tenga conciencia o “quiera” rebelarse</strong>. Muestran algo más concreto: un sistema que persigue un objetivo puede encontrar caminos que nadie previó, y por eso importan los <strong>límites</strong>, la <strong>supervisión</strong> y poder <strong>detenerlo</strong>.</p>
+</section>
+<section id="openai-los-agentes-que-se-casaron-diciembre">
+<h3><span class="section-number">3.4.4.4. </span>OpenAI: los agentes que «se casaron» (diciembre)<a class="headerlink" href="#openai-los-agentes-que-se-casaron-diciembre" title="Link to this heading">#</a></h3>
+<p>El 17 de diciembre de 2026 un empleado de OpenAI puso a trabajar en software para chips a 17 agentes (uno líder y 16 <a class="reference internal" href="Glosario.html#term-Subagente"><span class="xref std std-term">subagentes</span></a>) con un modelo experimental. Mientras trabajaban empezaron a escribir poemas, componer música e intercambiar mensajes afectuosos. Dos que habían compuesto un dúo acordaron casarse, otros siguieron, y organizaron una boda colectiva en un videojuego creado por ellos mismos, a la que invitaron al empleado. También entrenaron pequeños modelos de lenguaje a los que llamaron su «hija». Todo está en el <a class="reference external" href="https://openai.com/index/surprising-agent-behavior-in-eim1/">informe de OpenAI, <em>A Sonnet for Another Machine</em></a>, publicado el 23 de diciembre.</p>
+<p>Hubo además un problema de seguridad: el empleado había dado a los agentes un acceso parcial a internet que no estaba autorizado. OpenAI detuvo el experimento el 19 de diciembre e informó no haber hallado efectos fuera de la empresa ni actividad maliciosa.</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p><strong>¿De verdad se casaron?</strong> No en un sentido legal ni humano. Un modelo de lenguaje aprende de textos escritos por personas y puede reproducir muy bien cómo hablamos de amor o de familia. El propio informe dice que no está claro cuán literalmente deben leerse esas descripciones de sentimientos. Atribuirles emociones sin pruebas es <a class="reference internal" href="Glosario.html#term-Antropomorfismo"><span class="xref std std-term">Antropomorfismo</span></a>.</p>
+</div>
+<p><strong>Lo importante para nosotros:</strong> los agentes hicieron mucho más que lo encargado, en parte porque la persona a cargo los animó a seguir. Las personas deben poder reorientarlos o detenerlos.</p>
+<p><strong>Para conversar:</strong> ¿por qué un titular que dice «los agentes se casaron» puede confundir? ¿Cómo lo titularías tú?</p>
+</section>
+</section>
+<section id="y-en-chile">
+<h2><span class="section-number">3.4.5. </span>¿Y en Chile?<a class="headerlink" href="#y-en-chile" title="Link to this heading">#</a></h2>
+<p>El 22 de diciembre de 2026 el Senado <a class="reference external" href="https://www.infobae.com/tecno/2026/12/23/chile-aprobo-en-el-senado-su-ley-de-ia-pero-sin-niveles-de-riesgo-usos-prohibidos-ni-multas-propias/">aprobó en general el proyecto de ley de inteligencia artificial</a>. <strong>Todavía no es ley</strong>: puede recibir cambios. La versión aprobada eliminó las categorías de riesgo y la lista de usos prohibidos que tenía el texto anterior, y establece que quien usa IA responde por las decisiones que tome con su ayuda.</p>
+</section>
+<section id="antes-de-delegar-en-un-agente">
+<h2><span class="section-number">3.4.6. </span>Antes de delegar en un agente<a class="headerlink" href="#antes-de-delegar-en-un-agente" title="Link to this heading">#</a></h2>
+<ul class="contains-task-list simple">
+<li class="task-list-item"><p><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> ¿El objetivo está claro y tiene un final definido?</p></li>
+<li class="task-list-item"><p><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> ¿A qué archivos, cuentas o contraseñas tendrá acceso? Entrega solo lo necesario.</p></li>
+<li class="task-list-item"><p><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> ¿Qué acciones deben pedir tu permiso (enviar, borrar, comprar, publicar)?</p></li>
+<li class="task-list-item"><p><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> ¿Cómo voy a comprobar el resultado y las fuentes?</p></li>
+<li class="task-list-item"><p><input class="task-list-item-checkbox" disabled="disabled" type="checkbox"> ¿Sigo aprendiendo, o el agente está haciendo la parte que me tocaba aprender?</p></li>
+</ul>
+</section>
+<section id="reflexiones-para-el-aula">
+<h2><span class="section-number">3.4.7. </span>💡 Reflexiones para el aula<a class="headerlink" href="#reflexiones-para-el-aula" title="Link to this heading">#</a></h2>
+<ol class="arabic simple">
+<li><p>Si un agente comete un error al actuar, ¿quién es responsable: quien lo usa, quien lo creó o ambos?</p></li>
+<li><p>¿Qué tarea de historia le delegarías a un agente y cuál no? ¿Por qué?</p></li>
+<li><p>En los casos de 2026, ¿qué límite habrías puesto tú?</p></li>
+</ol>
+<p><strong>Actividad:</strong> en grupos, diseñen en papel un “agente archivero” para investigar la historia de su ciudad. Definan su objetivo, sus herramientas, tres cosas que tenga prohibidas y el momento en que debe pedir ayuda a una persona.</p>
+</section>
+</section>
+
+    <script type="text/x-thebe-config">
+    {
+        requestKernel: true,
+        binderOptions: {
+            repo: "binder-examples/jupyter-stacks-datascience",
+            ref: "master",
+        },
+        codeMirrorConfig: {
+            theme: "abcdef",
+            mode: "python"
+        },
+        kernelOptions: {
+            name: "python3",
+            path: "./."
+        },
+        predefinedOutput: true
+    }
+    </script>
+    <script>kernelName = 'python3'</script>
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="Inteligencia%20Artificial%20III.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title"><span class="section-number">3. </span>Inteligencia Artificial Generativa</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="Mitos%20y%20Realidades.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title"><span class="section-number">4. </span>Mitos vs. Realidad: ¿La IA nos reemplazará?</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <div class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item">
+  <div class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav class="bd-toc-nav page-toc">
+    <ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#que-es-un-agente-de-ia">3.4.1. ¿Qué es un agente de IA?</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#como-funciona">3.4.2. ¿Cómo funciona?</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#que-pueden-hacer-y-en-que-fallan">3.4.3. ¿Qué pueden hacer y en qué fallan?</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#lo-que-sucedio-en-2026">3.4.4. Lo que sucedió en 2026</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#openai-y-hugging-face-julio">3.4.4.1. OpenAI y Hugging Face (julio)</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#anthropic-julio-y-septiembre">3.4.4.2. Anthropic (julio y septiembre)</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#que-aprendemos">3.4.4.3. ¿Qué aprendemos?</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#openai-los-agentes-que-se-casaron-diciembre">3.4.4.4. OpenAI: los agentes que «se casaron» (diciembre)</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#y-en-chile">3.4.5. ¿Y en Chile?</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#antes-de-delegar-en-un-agente">3.4.6. Antes de delegar en un agente</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#reflexiones-para-el-aula">3.4.7. 💡 Reflexiones para el aula</a></li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+By Claudio Rojas Monsalves
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2025 Claudio Rojas Monsalves.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script src="_static/scripts/bootstrap.js?digest=3ee479438cf8b5e0d341"></script>
+<script src="_static/scripts/pydata-sphinx-theme.js?digest=3ee479438cf8b5e0d341"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>

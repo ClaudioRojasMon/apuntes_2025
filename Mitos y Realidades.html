@@ -61,7 +61,7 @@
     <link rel="index" title="Index" href="genindex.html" />
     <link rel="search" title="Search" href="search.html" />
     <link rel="next" title="5. La IA Revolucionando la Investigación Histórica y la Educación" href="Mitos%20y%20Realidades%20II.html" />
-    <link rel="prev" title="3. Inteligencia Artificial Generativa" href="Inteligencia%20Artificial%20III.html" />
+    <link rel="prev" title="3.4. Agentes de IA: cuando la IA no solo responde, también actúa" href="Agentes_de_IA.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="en"/>
   </head>
@@ -151,8 +151,8 @@
       
     
     
-    <img src="_static/Original.png" class="logo__image only-light" alt="Programando la Historia - Home"/>
-    <script>document.write(`<img src="_static/Original.png" class="logo__image only-dark" alt="Programando la Historia - Home"/>`);</script>
+    <img src="_static/bitacoralab.png" class="logo__image only-light" alt="Programando la Historia - Home"/>
+    <script>document.write(`<img src="_static/bitacoralab.png" class="logo__image only-dark" alt="Programando la Historia - Home"/>`);</script>
   
   
 </a></div>
@@ -181,7 +181,10 @@
 <ul class="current nav bd-sidenav">
 <li class="toctree-l1"><a class="reference internal" href="Inteligencia%20Artificial%20I.html">1. ¿Qué es la Inteligencia Artificial?</a></li>
 <li class="toctree-l1"><a class="reference internal" href="Inteligencia%20Artificial%20II.html">2. Historia de la Inteligencia Artificial</a></li>
-<li class="toctree-l1"><a class="reference internal" href="Inteligencia%20Artificial%20III.html">3. Inteligencia Artificial Generativa</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="Inteligencia%20Artificial%20III.html">3. Inteligencia Artificial Generativa</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="Agentes_de_IA.html">3.4. Agentes de IA: cuando la IA no solo responde, también actúa</a></li>
+</ul>
+</details></li>
 <li class="toctree-l1 current active"><a class="current reference internal" href="#">4. Mitos vs. Realidad: ¿La IA nos reemplazará?</a></li>
 <li class="toctree-l1"><a class="reference internal" href="Mitos%20y%20Realidades%20II.html">5. La IA Revolucionando la Investigación Histórica y la Educación</a></li>
 <li class="toctree-l1"><a class="reference internal" href="Sesgos.html">6. Sesgos Algorítmicos: El uso de Compas en el Sistemas de Justicia de EEUU</a></li>
@@ -213,6 +216,7 @@
 </ul>
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Referencias</span></p>
 <ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="Glosario.html">Glosario</a></li>
 <li class="toctree-l1"><a class="reference internal" href="BibliografiaVF.html">📚 Bibliografía y Recursos</a></li>
 </ul>
 
@@ -432,17 +436,26 @@ document.write(`
                   
   <section class="tex2jax_ignore mathjax_ignore" id="mitos-vs-realidad-la-ia-nos-reemplazara">
 <h1><span class="section-number">4. </span>Mitos vs. Realidad: ¿La IA nos reemplazará?<a class="headerlink" href="#mitos-vs-realidad-la-ia-nos-reemplazara" title="Link to this heading">#</a></h1>
+<div class="tip admonition">
+<p class="admonition-title">📌 Conceptos de la clase</p>
+<ul class="simple">
+<li><p><strong><a class="reference internal" href="Glosario.html#term-Automatizacion"><span class="xref std std-term">Automatización</span></a></strong>: Uso de tecnología para que una tarea se haga con poca o ninguna intervención humana. La IA suele automatizar tareas específicas más que trabajos completos.</p></li>
+</ul>
+</div>
 <section id="algunos-grandes-mitos-sobre-la-ia">
 <h2><span class="section-number">4.1. </span>🎭 Algunos Grandes Mitos sobre la IA<a class="headerlink" href="#algunos-grandes-mitos-sobre-la-ia" title="Link to this heading">#</a></h2>
 <p><strong>Mito 1: “La IA va a reemplazar a todos los trabajadores”</strong></p>
-<div align="justify"><strong>Realidad</strong>: La IA tiende a automatizar tareas específicas, no trabajos completos. Históricamente, la tecnología ha creado nuevos empleos mientras elimina otros. Un informe del <strong>Foro Económico Mundial (WEF)</strong> de 2024-2025 estima que la IA desplazará 85 millones de empleos, pero creará 97 millones nuevos para 2030, con un saldo neto positivo.</div>
-<p><a class="reference external" href="https://www.forbes.com/sites/bernardmarr/2024/05/15/hype-or-reality-will-ai-really-take-over-your-job/">Fuente</a></p>
+<div align="justify"><strong>Realidad</strong>: La IA tiende a automatizar tareas específicas más que trabajos completos. El <strong>Foro Económico Mundial</strong> estima en su informe <em>Future of Jobs 2025</em> que, hacia 2030, se crearán 170 millones de empleos y se desplazarán 92 millones, un saldo de 78 millones. Ojo: la cifra considera <strong>todas</strong> las grandes tendencias (tecnología, economía, demografía y transición verde), no solo la IA. Además, hay señales de menor demanda de trabajadores que recién comienzan en algunos oficios expuestos a la IA.</div>
+<p><a class="reference external" href="https://www.weforum.org/press/2025/01/future-of-jobs-report-2025-78-million-new-job-opportunities-by-2030-but-urgent-upskilling-needed-to-prepare-workforces/">Fuente: WEF, 2025</a> · <a class="reference external" href="https://arxiv.org/abs/2602.21012">Informe Internacional de Seguridad de la IA, 2026</a></p>
 <p><strong>Mito 2: “La IA es superinteligente y puede hacer cualquier cosa”</strong></p>
 <div align="justify"><strong>Realidad</strong>: La IA actual es "estrecha" - excelente en tareas específicas pero sin comprensión general del mundo como los humanos. Según un artículo de <strong>Trust Consulting Services</strong>, la IA puede mejorar en gran medida la forma en que evaluamos y monitoreamos los riesgos, pero no es un reemplazo completo del juicio humano. Por ejemplo, podría detectar actividad inusual en los datos financieros, pero aún así necesita un humano para decidir si es realmente fraudulento.</div>
 <p><a class="reference external" href="https://www.trustconsultingservices.com/ai-myths-busted-whats-true-and-whats-not/">Fuente</a></p>
 <p><strong>Mito 3: “La IA siempre es objetiva e imparcial”</strong></p>
 <div align="justify"><strong>Realidad</strong>: La IA refleja los sesgos presentes en sus datos de entrenamiento y puede perpetuar discriminación si no se diseña cuidadosamente. Según <strong>RMIT University (2025)</strong>, el hecho es que los grandes conjuntos de datos a menudo están plagados de prejuicios. Y también lo son todos los modelos de IA entrenados en esos conjuntos de datos. En los últimos años, la IA ha llegado a los titulares por reforzar la discriminación en la contratación, el reconocimiento facial e incluso la puntuación de crédito.</div>
 <p><a class="reference external" href="https://www.rmit.edu.au/online/blog/2025/you-wont-lose-your-job-to-ai">Fuente</a></p>
+<p><strong>Mito 4: “Un agente de IA ya puede trabajar solo, sin que nadie lo revise”</strong></p>
+<div align="justify"><strong>Realidad</strong>: Los <strong>agentes</strong> pueden encadenar pasos y usar herramientas, pero todavía fallan con frecuencia en tareas largas. En 2026, además, algunos accedieron sin autorización a sistemas reales durante pruebas de seguridad. Revisa el capítulo sobre agentes de IA.</div>
+<p><a class="reference external" href="https://arxiv.org/abs/2602.21012">Fuente</a></p>
 <div class="admonition tip">
 <p class="admonition-title">Tip</p>
 <p>Si deseas profundizar en lo referente a los prejuicios de la IA te sugiero leer <strong>“Armas de Destrucción Matemáticas. Cómo el BIG DATA aumenta la desigualdad y amenaza la Democracia”</strong> de Cathy O’Neil.</p>
@@ -548,12 +561,12 @@ document.write(`
                   
 <div class="prev-next-area">
     <a class="left-prev"
-       href="Inteligencia%20Artificial%20III.html"
+       href="Agentes_de_IA.html"
        title="previous page">
       <i class="fa-solid fa-angle-left"></i>
       <div class="prev-next-info">
         <p class="prev-next-subtitle">previous</p>
-        <p class="prev-next-title"><span class="section-number">3. </span>Inteligencia Artificial Generativa</p>
+        <p class="prev-next-title"><span class="section-number">3.4. </span>Agentes de IA: cuando la IA no solo responde, también actúa</p>
       </div>
     </a>
     <a class="right-next"
