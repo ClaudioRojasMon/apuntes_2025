@@ -2,7 +2,7 @@
 <!DOCTYPE html>
 
 
-<html lang="en" data-content_root="./" >
+<html lang="es" data-content_root="./" >
 
   <head>
     <meta charset="utf-8" />
@@ -41,7 +41,7 @@
 <link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=3ee479438cf8b5e0d341" />
   <script src="_static/vendor/fontawesome/6.5.2/js/all.min.js?digest=3ee479438cf8b5e0d341"></script>
 
-    <script src="_static/documentation_options.js?v=9eb32ce0"></script>
+    <script src="_static/documentation_options.js?v=78d55cf8"></script>
     <script src="_static/doctools.js?v=9a2dae69"></script>
     <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
     <script src="_static/clipboard.min.js?v=a7894cd8"></script>
@@ -51,6 +51,7 @@
     <script>let toggleHintHide = 'Click to hide';</script>
     <script>let toggleOpenOnPrint = 'true';</script>
     <script src="_static/togglebutton.js?v=4a39c7ea"></script>
+    <script src="_static/translations.js?v=d190bf04"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
     <script src="_static/design-tabs.js?v=f930bc37"></script>
     <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
@@ -58,12 +59,12 @@
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
     <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'Capitulo_21_Funciones_Parametros';</script>
-    <link rel="index" title="Index" href="genindex.html" />
-    <link rel="search" title="Search" href="search.html" />
+    <link rel="index" title="Índice" href="genindex.html" />
+    <link rel="search" title="Búsqueda" href="search.html" />
     <link rel="next" title="22. Introducción a Pandas" href="Capitulo_22_Introduccion_Pandas.html" />
     <link rel="prev" title="20. Ciclo While y Control de Flujo: Repetir Hasta que la Historia Cambie" href="Capitulo_20_While_Control_Flujo.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
-  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:language" content="es"/>
   </head>
   
   
@@ -71,12 +72,12 @@
 
   
   
-  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Saltar al contenido principal</a></div>
   
   <div id="pst-scroll-pixel-helper"></div>
   
   <button type="button" class="btn rounded-pill" id="pst-back-to-top">
-    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+    <i class="fa-solid fa-arrow-up"></i>Volver arriba</button>
 
   
   <input type="checkbox"
@@ -160,9 +161,9 @@
 
  <script>
  document.write(`
-   <button class="btn navbar-btn search-button-field search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+   <button class="btn navbar-btn search-button-field search-button__button" title="Búsqueda" aria-label="Búsqueda" data-bs-placement="bottom" data-bs-toggle="tooltip">
     <i class="fa-solid fa-magnifying-glass"></i>
-    <span class="search-button__default-text">Search</span>
+    <span class="search-button__default-text">Búsqueda</span>
     <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
    </button>
  `);
@@ -182,7 +183,7 @@
 <li class="toctree-l1"><a class="reference internal" href="Inteligencia%20Artificial%20I.html">1. ¿Qué es la Inteligencia Artificial?</a></li>
 <li class="toctree-l1"><a class="reference internal" href="Inteligencia%20Artificial%20II.html">2. Historia de la Inteligencia Artificial</a></li>
 <li class="toctree-l1 has-children"><a class="reference internal" href="Inteligencia%20Artificial%20III.html">3. Inteligencia Artificial Generativa</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
-<li class="toctree-l2"><a class="reference internal" href="Agentes_de_IA.html">3.4. Agentes de IA: cuando la IA no solo responde, también actúa</a></li>
+<li class="toctree-l2"><a class="reference internal" href="Agentes_de_IA.html">3.5. Agentes de IA: cuando la IA no solo responde, también actúa</a></li>
 </ul>
 </details></li>
 <li class="toctree-l1"><a class="reference internal" href="Mitos%20y%20Realidades.html">4. Mitos vs. Realidad: ¿La IA nos reemplazará?</a></li>
@@ -192,7 +193,7 @@
 <li class="toctree-l1"><a class="reference internal" href="Datos.html">8. Privacidad y Datos Personales en la Era Digital</a></li>
 <li class="toctree-l1"><a class="reference internal" href="Elecci%C3%B3n%20de%20IA.html">9. ¿Cómo mejorar tus tareas escolares sin hacer trampa?</a></li>
 <li class="toctree-l1"><a class="reference internal" href="Herramientas%20para%20la%20IA%20Generativa.html">10. Herramientas de IA Generativa</a></li>
-<li class="toctree-l1"><a class="reference internal" href="Prompt.html">11. Prompting Efectivo: El arte de “conversar” con la IA</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Prompt.html">11. Prompting Efectivo: El arte de «conversar» con la IA</a></li>
 <li class="toctree-l1"><a class="reference internal" href="Proyectos.html">12. Proyectos Estudiantiles Potenciados por IA</a></li>
 </ul>
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Programación Básica</span></p>
@@ -274,7 +275,7 @@
       
       <li><a href="https://github.com/ClaudioRojasMon/apuntes_2025" target="_blank"
    class="btn btn-sm btn-source-repository-button dropdown-item"
-   title="Source repository"
+   title="Repositorio de origen"
    data-bs-placement="left" data-bs-toggle="tooltip"
 >
   
@@ -291,7 +292,7 @@
       
       <li><a href="https://github.com/ClaudioRojasMon/apuntes_2025/issues/new?title=Issue%20on%20page%20%2FCapitulo_21_Funciones_Parametros.html&body=Your%20issue%20content%20here." target="_blank"
    class="btn btn-sm btn-source-issues-button dropdown-item"
-   title="Open an issue"
+   title="Abrir un problema"
    data-bs-placement="left" data-bs-toggle="tooltip"
 >
   
@@ -312,7 +313,7 @@
 
 
 <div class="dropdown dropdown-download-buttons">
-  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Download this page">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Descarga esta pagina">
     <i class="fas fa-download"></i>
   </button>
   <ul class="dropdown-menu">
@@ -321,7 +322,7 @@
       
       <li><a href="_sources/Capitulo_21_Funciones_Parametros.ipynb" target="_blank"
    class="btn btn-sm btn-download-source-button dropdown-item"
-   title="Download source file"
+   title="Descargar archivo fuente"
    data-bs-placement="left" data-bs-toggle="tooltip"
 >
   
@@ -339,7 +340,7 @@
       <li>
 <button onclick="window.print()"
   class="btn btn-sm btn-download-pdf-button dropdown-item"
-  title="Print to PDF"
+  title="Imprimir en PDF"
   data-bs-placement="left" data-bs-toggle="tooltip"
 >
   
@@ -359,7 +360,7 @@
 
 <button onclick="toggleFullScreen()"
   class="btn btn-sm btn-fullscreen-button"
-  title="Fullscreen mode"
+  title="Modo de pantalla completa"
   data-bs-placement="bottom" data-bs-toggle="tooltip"
 >
   
@@ -374,7 +375,7 @@
 
 <script>
 document.write(`
-  <button class="btn btn-sm navbar-btn theme-switch-button" title="light/dark" aria-label="light/dark" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <button class="btn btn-sm navbar-btn theme-switch-button" title="claro/oscuro" aria-label="claro/oscuro" data-bs-placement="bottom" data-bs-toggle="tooltip">
     <span class="theme-switch nav-link" data-mode="light"><i class="fa-solid fa-sun fa-lg"></i></span>
     <span class="theme-switch nav-link" data-mode="dark"><i class="fa-solid fa-moon fa-lg"></i></span>
     <span class="theme-switch nav-link" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg"></i></span>
@@ -385,7 +386,7 @@ document.write(`
 
 <script>
 document.write(`
-  <button class="btn btn-sm navbar-btn search-button search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <button class="btn btn-sm navbar-btn search-button search-button__button" title="Búsqueda" aria-label="Búsqueda" data-bs-placement="bottom" data-bs-toggle="tooltip">
     <i class="fa-solid fa-magnifying-glass fa-lg"></i>
   </button>
 `);
@@ -409,7 +410,7 @@ document.write(`
         <div id="jb-print-toc">
             
             <div>
-                <h2> Contents </h2>
+                <h2> Contenido </h2>
             </div>
             <nav aria-label="Page">
                 <ul class="visible nav section-nav flex-column">
@@ -471,7 +472,7 @@ document.write(`
 </ul>
 </div>
 <blockquote class="epigraph">
-<div><p>“La capacidad de crear una realidad imaginada a partir de palabras permitió que un gran número de extraños cooperaran de manera efectiva. Pero también significó que el éxito o el fracaso dependía de historias, no de hechos.”</p>
+<div><p>«La capacidad de crear una realidad imaginada a partir de palabras permitió que un gran número de extraños cooperaran de manera efectiva. Pero también significó que el éxito o el fracaso dependía de historias, no de hechos.»</p>
 <p class="attribution">—Yuval Noah Harari, <em>De animales a dioses</em> (2014)</p>
 </div></blockquote>
 <section id="objetivos-de-aprendizaje">
@@ -561,7 +562,7 @@ Prepárate para analizar datos del pasado.
 </section>
 <section id="funciones-con-parametros">
 <h2><span class="section-number">21.3. </span>Funciones con Parámetros<a class="headerlink" href="#funciones-con-parametros" title="Link to this heading">#</a></h2>
-<p>Los <strong>parámetros</strong> son como “espacios en blanco” que llenamos cuando usamos la función.</p>
+<p>Los <strong>parámetros</strong> son como «espacios en blanco» que llenamos cuando usamos la función.</p>
 <section id="un-parametro">
 <h3><span class="section-number">21.3.1. </span>Un parámetro<a class="headerlink" href="#un-parametro" title="Link to this heading">#</a></h3>
 <div class="cell docutils container">
@@ -986,6 +987,13 @@ Logro principal: Heroísmo en el Combate Naval de Iquique
 <section id="ejercicio-1-funcion-de-area">
 <h3><span class="section-number">21.8.1. </span>Ejercicio 1: Función de Área<a class="headerlink" href="#ejercicio-1-funcion-de-area" title="Link to this heading">#</a></h3>
 <p>Crea una función <code class="docutils literal notranslate"><span class="pre">calcular_area_rectangulo(base,</span> <span class="pre">altura)</span></code> que retorne el área.</p>
+<div class="note dropdown admonition">
+<p class="admonition-title">🤝 Apoyo para realizar la actividad</p>
+<ul class="simple">
+<li><p>Molde: <code class="docutils literal notranslate"><span class="pre">def</span> <span class="pre">nombre(parametros):</span></code> y dentro un <code class="docutils literal notranslate"><span class="pre">return</span></code>.</p></li>
+<li><p>Llama la función con números que puedas calcular a mano.</p></li>
+</ul>
+</div>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Tu código aquí</span>
@@ -997,6 +1005,13 @@ Logro principal: Heroísmo en el Combate Naval de Iquique
 <section id="ejercicio-2-verificador-de-ano-bisiesto">
 <h3><span class="section-number">21.8.2. </span>Ejercicio 2: Verificador de Año Bisiesto<a class="headerlink" href="#ejercicio-2-verificador-de-ano-bisiesto" title="Link to this heading">#</a></h3>
 <p>Crea una función <code class="docutils literal notranslate"><span class="pre">es_bisiesto(anio)</span></code> que retorne <code class="docutils literal notranslate"><span class="pre">True</span></code> si es bisiesto, <code class="docutils literal notranslate"><span class="pre">False</span></code> si no.</p>
+<div class="note dropdown admonition">
+<p class="admonition-title">🤝 Apoyo para realizar la actividad</p>
+<ul class="simple">
+<li><p>Revisa primero si es divisible por 400, luego por 100 y al final por 4.</p></li>
+<li><p>Prueba con 1900 (no es bisiesto) y 2000 (sí lo es).</p></li>
+</ul>
+</div>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Tu código aquí</span>
@@ -1008,6 +1023,13 @@ Logro principal: Heroísmo en el Combate Naval de Iquique
 <section id="ejercicio-3-calculadora-de-promedios">
 <h3><span class="section-number">21.8.3. </span>Ejercicio 3: Calculadora de Promedios<a class="headerlink" href="#ejercicio-3-calculadora-de-promedios" title="Link to this heading">#</a></h3>
 <p>Crea una función que reciba una lista de notas y retorne el promedio y si aprueba (promedio &gt;= 4.0).</p>
+<div class="note dropdown admonition">
+<p class="admonition-title">🤝 Apoyo para realizar la actividad</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">sum()</span></code> y <code class="docutils literal notranslate"><span class="pre">len()</span></code> sirven para calcular el promedio.</p></li>
+<li><p>Puedes devolver dos valores: <code class="docutils literal notranslate"><span class="pre">return</span> <span class="pre">promedio,</span> <span class="pre">aprueba</span></code>.</p></li>
+</ul>
+</div>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Tu código aquí</span>
@@ -1100,18 +1122,18 @@ Logro principal: Heroísmo en el Combate Naval de Iquique
 <div class="prev-next-area">
     <a class="left-prev"
        href="Capitulo_20_While_Control_Flujo.html"
-       title="previous page">
+       title="página anterior">
       <i class="fa-solid fa-angle-left"></i>
       <div class="prev-next-info">
-        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-subtitle">anterior</p>
         <p class="prev-next-title"><span class="section-number">20. </span>Ciclo While y Control de Flujo: Repetir Hasta que la Historia Cambie</p>
       </div>
     </a>
     <a class="right-next"
        href="Capitulo_22_Introduccion_Pandas.html"
-       title="next page">
+       title="siguiente página">
       <div class="prev-next-info">
-        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-subtitle">siguiente</p>
         <p class="prev-next-title"><span class="section-number">22. </span>Introducción a Pandas</p>
       </div>
       <i class="fa-solid fa-angle-right"></i>
@@ -1128,7 +1150,7 @@ Logro principal: Heroísmo en el Combate Naval de Iquique
 
   <div class="sidebar-secondary-item">
   <div class="page-toc tocsection onthispage">
-    <i class="fa-solid fa-list"></i> Contents
+    <i class="fa-solid fa-list"></i> Contenido
   </div>
   <nav class="bd-toc-nav page-toc">
     <ul class="visible nav section-nav flex-column">
@@ -1180,7 +1202,7 @@ Logro principal: Heroísmo en el Combate Naval de Iquique
   <div class="footer-item">
     
 <p class="component-author">
-By Claudio Rojas Monsalves
+Por Claudio Rojas Monsalves
 </p>
 
   </div>
@@ -1190,7 +1212,7 @@ By Claudio Rojas Monsalves
 
   <p class="copyright">
     
-      © Copyright 2025 Claudio Rojas Monsalves.
+      © Copyright 2026 Claudio Rojas Monsalves.
       <br/>
     
   </p>
