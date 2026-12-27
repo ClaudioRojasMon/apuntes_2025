@@ -29,6 +29,12 @@ Auditoría de algoritmos
 Automatización
   Uso de tecnología para que una tarea se haga con poca o ninguna intervención humana. La IA suele automatizar tareas específicas más que trabajos completos.
 
+Conjetura
+  Afirmación matemática que se cree verdadera, pero que todavía no se ha demostrado.
+
+Contraejemplo
+  Un solo caso que muestra que una afirmación general es falsa.
+
 Cookies
   Pequeños archivos que un sitio web guarda en el navegador para recordar información sobre quien lo visita.
 
@@ -38,6 +44,9 @@ Datos personales
 Deepfake
   Video, audio o imagen creado o alterado con IA para mostrar algo que nunca ocurrió.
 
+Demostración
+  Razonamiento que prueba que una afirmación es verdadera en todos los casos.
+
 Derechos ARCO
   Derechos de acceso, rectificación, cancelación y oposición sobre los propios datos.
 
@@ -46,6 +55,9 @@ Desinformación
 
 Desviación de objetivos
   Cuando un agente termina persiguiendo fines distintos de los que le encargaron.
+
+Ética
+  Reflexión sobre lo que es correcto hacer. En un proyecto con IA implica documentar y citar su uso y distinguir el análisis propio del contenido generado.
 
 Hito
   Acontecimiento que marca un antes y un después en un proceso histórico.
@@ -77,11 +89,11 @@ MCP
 Metadatos
   Datos que describen otros datos, como la fecha y el lugar en que se tomó una foto.
 
-Modelo
-  Sistema entrenado con datos que reconoce patrones y los usa para producir resultados.
-
 Método socrático
   Pedir a la IA que guíe con preguntas en lugar de entregar la respuesta.
+
+Modelo
+  Sistema entrenado con datos que reconoce patrones y los usa para producir resultados.
 
 Neurona artificial
   Modelo matemático inspirado en las neuronas del cerebro, propuesto en 1943.
@@ -125,11 +137,11 @@ Verificación
 Verificación cruzada
   Contrastar una respuesta con otra herramienta o con fuentes independientes.
 
+Verificación formal
+  Comprobación de cada paso de una demostración mediante un programa de computador, como Lean.
+
 Visualización
   Representación de datos o procesos mediante gráficos, mapas, infografías o líneas de tiempo.
-
-Ética
-  Reflexión sobre lo que es correcto hacer. En un proyecto con IA implica documentar y citar su uso y distinguir el análisis propio del contenido generado.
 ```
 
 ## Unidad 2: Programación Básica

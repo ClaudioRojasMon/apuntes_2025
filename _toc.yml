@@ -11,6 +11,8 @@ parts:
           - file: Agentes_de_IA
       - file: Mitos y Realidades
       - file: Mitos y Realidades II
+        sections:
+          - file: IA_y_Matematicas
       - file: Sesgos
       - file: Deepfakes
       - file: Datos
