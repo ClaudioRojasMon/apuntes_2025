@@ -12,12 +12,12 @@ bibtex_bibfiles:
 sphinx:
   config:
     bibtex_reference_style: author_year
-    copyright: "2025 Claudio Rojas Monsalves"
+    language: es
+    copyright: "2026 Claudio Rojas Monsalves"
   extra_templates_path:
     - _templates
 repository:
   url: https://github.com/ClaudioRojasMon/apuntes_2025
-  path_to_book: .
   branch: main
 html:
   use_issues_button: true
