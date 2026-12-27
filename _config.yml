@@ -2,6 +2,9 @@
 title: Programando la Historia
 author: Claudio Rojas Monsalves
 logo: bitacoralab.png
+# Carpeta local de archivos antiguos: no se compila
+exclude_patterns: [_build, "_archivo/*"]
+
 execute:
   execute_notebooks: 'off'
 latex:

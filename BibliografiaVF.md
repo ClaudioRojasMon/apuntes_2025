@@ -164,4 +164,4 @@ Se recomienda a los estudiantes verificar siempre la información y consultar la
 
 ---
 
-*Última actualización: 2025*
+*Última actualización: diciembre de 2026*
