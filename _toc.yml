@@ -12,6 +12,7 @@ parts:
       - file: Mitos y Realidades
       - file: Mitos y Realidades II
         sections:
+          - file: IA_en_la_Educacion
           - file: IA_y_Matematicas
       - file: Sesgos
       - file: Deepfakes
